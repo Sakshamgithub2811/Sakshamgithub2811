@@ -1,6 +1,6 @@
 ### Hi, I'm Saksham Shrivastava 👋
 
-**Full-Stack MERN & GenAI Developer** · MCA '27 (IPS Academy, Indore) · Ex-Full Stack Intern @ **META-TAG Solutions**
+**Full-Stack MERN & GenAI Developer** · MCA '27 (IPS Academy, Indore) · Ex-Full Stack Intern @ **Metatag Solutions**
 
 Shifting from Developer → Engineer mindset — shipping production web apps, not just localhost demos.
 
